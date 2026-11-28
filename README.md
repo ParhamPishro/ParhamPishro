@@ -9,7 +9,7 @@
 • Biomedical Data Science
 • Applied Machine Learning
 • Healthcare AI
-• Neuroinformatics
+• Neuroinformatics.
 
 - :email: How to reach me **PrPishro@gmail.com**
 
