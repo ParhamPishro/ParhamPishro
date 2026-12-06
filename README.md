@@ -4,12 +4,12 @@
 <h3 align="center"> :computer: Mid-level Data Scientist </h3>
 
 **Research Interests:**
- Computational Cognitive Neuroscience
+ Neural Data Science
+• Computational Cognitive Neuroscience
 • NeuroAI
-• Neural Data Science
+• Neuroinformatics
 • Applied Machine Learning
 • Mental Health AI
-• Neuroinformatics.
 
 - :email: How to reach me **PrPishro@gmail.com**
 
