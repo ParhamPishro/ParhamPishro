@@ -6,7 +6,7 @@
 **Research Interests:**
  Computational Cognitive Neuroscience
 • NeuroAI
-• Biomedical Data Science
+• Neural Data Science
 • Applied Machine Learning
 • Mental Health AI
 • Neuroinformatics.
