@@ -9,7 +9,7 @@
 • NeuroAI
 • Neuroinformatics
 • Applied Machine Learning
-• Mental Health AI.
+• Mental Health AI
 
 - :email: How to reach me **PrPishro@gmail.com**
 
