@@ -7,8 +7,8 @@
  Neural Data Science
 • Computational Cognitive Neuroscience
 • NeuroAI
-• Neuroinformatics
 • Applied Machine Learning
+• Neuroinformatics
 • Mental Health AI
 
 - :email: How to reach me **PrPishro@gmail.com**
