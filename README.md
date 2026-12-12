@@ -9,7 +9,7 @@
 • Computational Cognitive Neuroscience
 • Applied Machine Learning
 • Neuroinformatics
-• Mental Health AI
+• Mental Health AI.
 
 - :email: How to reach me **PrPishro@gmail.com**
 
